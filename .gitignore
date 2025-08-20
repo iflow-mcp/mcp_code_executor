@@ -1,3 +1,4 @@
-# .gitignore
 node_modules/
-generated_code/
+build/
+*.log
+.DS_Store

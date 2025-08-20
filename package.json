@@ -1,11 +1,10 @@
 {
-  "name": "code_execution_server",
+  "name": "@iflow-mcp/mcp_code_executor",
   "version": "0.2.0",
   "description": "execute code",
-  "private": true,
   "type": "module",
   "bin": {
-    "code execution server": "./build/index.js"
+    "mcp_code_executor": "./build/index.js"
   },
   "files": [
     "build"
